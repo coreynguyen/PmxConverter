@@ -878,7 +878,7 @@ struct App {
 			std::wstring t = std::wstring(kAppName) + L" " + kVersion +
 				L"\n\nConverts XNALara / XNALara Posing Studio models (and OBJ, SMD, 3DS, "
 				L"Yuke's YOBJ, PMX) to MikuMikuDance PMX.\n\n"
-				L"Original tool by mariokart64n.\n"
+				L"By Corey Nguyen (mariokart64n).\n"
 				L"XPS format notes: johnzero7 (XNALaraMesh).\n"
 				L"Unicode handling notes: yumetodo.\n\n"
 				L"No third-party libraries. Drag files onto the window or the exe; "

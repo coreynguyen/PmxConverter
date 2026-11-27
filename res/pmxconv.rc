@@ -17,7 +17,7 @@ BEGIN
     BEGIN
         BLOCK "040904B0"
         BEGIN
-            VALUE "CompanyName",      "mariokart64n"
+            VALUE "CompanyName",      "Corey Nguyen"
             VALUE "FileDescription",  "PMX Converter - XNALara/XPS to MikuMikuDance"
             VALUE "FileVersion",      PMXCONV_VER_STR
             VALUE "InternalName",     "pmxconv"

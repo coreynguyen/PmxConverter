@@ -155,7 +155,7 @@ XPS models to rescue.
 
 ## Credits
 
-- Corey Nguyen (mariokart64n): author.
+- Corey Nguyen: author.
 - johnzero7: XPS format notes (XNALaraMesh).
 - yumetodo: Windows Unicode notes.
 - junkoenoshima: 1.x beta testing.

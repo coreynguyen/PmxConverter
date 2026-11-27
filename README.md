@@ -33,6 +33,22 @@ light and dark themes. A single Windows exe with no dependencies.
 Get the latest build from [Releases](https://github.com/coreynguyen/PmxConverter/releases).
 Unzip it and keep `lang.ini` next to `pmxconv.exe`.
 
+### Legacy 1.x builds
+
+The old FLTK builds, kept for reference. Version 2.0 replaces them all.
+
+| version | link | notes |
+|---|---|---|
+| 1.32 | [mega.nz](https://mega.nz/file/A6pjFDYS#9SeYVA4QS3GTER3FX3Q7DhWEsg_DYpJR95TF_i8mPMk) | last 1.x release |
+| 1.31 | [mega.nz](https://mega.nz/file/d2gXRQxC#wTArGfVtACkBFTnzHvhOH7GAKCDlE27oCoFClO4KO3o) | |
+| 1.30 | [mega.nz](https://mega.nz/#!drAl0YTL!qiGV0EHPuOCi3CI9_yg42GbcXbLCoiLhhjIX17YxFQU) | |
+| 1.29 | [mega.nz](https://mega.nz/#!FnomCA7b!1LsPLWI21ukPyjJkiB4okE7WLYg0fsfmGjQJ8T7IRys) | |
+| 1.28 | [mega.nz](https://mega.nz/#!cipQAK4S!MYKPIKyJfZ-WVHcNkk2Vfr8RwblRX902WWAWPZX2Ccc) | |
+| 1.27 | [mega.nz](https://mega.nz/#!w6pBUQBK!Ai6WKMGZ3a6KN-JqValIlN5SXjRDrYQnnADjrsE3yPI) | |
+| 1.26 | [mega.nz](https://mega.nz/#!QrBgyQCC!EnpsunlYx84duf1TB4IaHzzrdBf-zDeCC9fQQMNwnS4) | |
+| 1.24 | [mega.nz](https://mega.nz/#!8rZVgAhY!LhotTAKUMd3S5IMmLPCgQBYUxMSK2VjbwUUTxTUb9hY) | first GUI version |
+| 1.00 | [mediafire](https://www.mediafire.com/file/h94hj1ate1atb4k/pmxconv.zip/file) | command line only, no GUI |
+
 ## Video guide
 
 - Current: https://youtu.be/ISYab0a95iE

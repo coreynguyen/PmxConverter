@@ -1,0 +1,12 @@
+build/
+out/
+*.o
+*.res
+*_new.pmx
+*_merged.pmx
+settings.ini
+paths.ini
+*.tmp
+.vs/
+CMakeSettings.json
+__pycache__/

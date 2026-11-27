@@ -1,0 +1,8 @@
+#ifndef PMXCONV_RESOURCE_H
+#define PMXCONV_RESOURCE_H
+#define IDI_APP 101
+#define PMXCONV_VER_MAJOR 2
+#define PMXCONV_VER_MINOR 0
+#define PMXCONV_VER_PATCH 0
+#define PMXCONV_VER_STR "2.0.0"
+#endif

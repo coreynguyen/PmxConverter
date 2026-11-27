@@ -1,0 +1,33 @@
+#include <windows.h>
+#include "resource.h"
+
+IDI_APP ICON "pmxconv.ico"
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "pmxconv.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION     PMXCONV_VER_MAJOR, PMXCONV_VER_MINOR, PMXCONV_VER_PATCH, 0
+PRODUCTVERSION  PMXCONV_VER_MAJOR, PMXCONV_VER_MINOR, PMXCONV_VER_PATCH, 0
+FILEFLAGSMASK   0x3fL
+FILEFLAGS       0x0L
+FILEOS          VOS_NT_WINDOWS32
+FILETYPE        VFT_APP
+FILESUBTYPE     0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName",      "mariokart64n"
+            VALUE "FileDescription",  "PMX Converter - XNALara/XPS to MikuMikuDance"
+            VALUE "FileVersion",      PMXCONV_VER_STR
+            VALUE "InternalName",     "pmxconv"
+            VALUE "OriginalFilename", "pmxconv.exe"
+            VALUE "ProductName",      "PMX Converter"
+            VALUE "ProductVersion",   PMXCONV_VER_STR
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
